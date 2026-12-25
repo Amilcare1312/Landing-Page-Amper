@@ -1,6 +1,6 @@
 # Calendário Instagram + Facebook — Amper Energia (04 a 15/01/2027)
 
-Situação: **rascunho, aguardando aprovação**. Nada foi agendado. Horários no fuso America/Sao_Paulo.
+Situação: **agendado na Metricool** em 25/12/2026, com publicação automática no Instagram e no Facebook. Horários no fuso America/Sao_Paulo.
 
 ## 1. Seg 04/01, 12h — Solar residencial (`artes/01-solar-residencial.jpg`)
 Dois orçamentos de energia solar podem parecer iguais no preço e ser muito diferentes no telhado.
